@@ -1,0 +1,60 @@
+{
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 2060 SUPER",
+  "rank_and_equivalence": {
+    "ogw_512_3d_params": 12800,
+    "dense_512_params": 262144,
+    "ogw_512_compression_x": 20.48,
+    "ogw_512_rank": 512,
+    "iso_param_lowrank_rank": 12,
+    "matrix_free_vs_dense_max_err": 7.152557373046875e-07,
+    "init_std_ratio_512": 1.0,
+    "ogw_rect_512x2048_rank": 512,
+    "ogw_rect_compression_x": 24.38,
+    "ogw_256_4d_rank": 256,
+    "ogw_256_4d_compression_x": 15.06
+  },
+  "grad_flow": {
+    "dead_grads": 0,
+    "unchanged_params": 0,
+    "total_tensors": 8
+  },
+  "bench_4096x4096_fp16": {
+    "dense_bytes": 33554432,
+    "ogw_3d_bytes": 401408,
+    "compression_x": 83.59,
+    "triton_vs_pytorch_fp16_max_err": 0.001953,
+    "b32_dense_ms": 0.1329,
+    "b32_ogw_triton_ms": 0.6388,
+    "b32_ogw_pytorch_ms": 0.6464,
+    "b1_dense_ms": 0.1054,
+    "b1_ogw_triton_ms": 0.6045,
+    "b1_ogw_pytorch_ms": 0.5447,
+    "b1_speedup_ogw_triton_vs_dense": 0.17,
+    "b1_speedup_ogw_pytorch_vs_dense": 0.19
+  },
+  "live_1tb_virtual_gpu_proof": {
+    "num_layers": 128,
+    "dim_per_layer": 65536,
+    "hypercube_shape": [
+      16,
+      16,
+      16,
+      16
+    ],
+    "virtual_dense_fp16_bytes": 1099511627776,
+    "virtual_dense_fp16_TB": 1.1,
+    "virtual_dense_fp16_TiB": 1.0,
+    "actual_gpu_param_bytes": 1090519040,
+    "actual_gpu_param_GB": 1.091,
+    "compression_x": 1008.2,
+    "peak_vram_GB": 1.116,
+    "build_sec": 19.46,
+    "full_128_layer_forward_ms": 72.71,
+    "ms_per_layer": 0.568,
+    "effective_virtual_TB_per_sec": 15.12,
+    "nan_count": 0,
+    "out_std": 1.1712,
+    "honest_note": "1.10 TB is the virtual dense-equivalent FP16 operator size (128x 65536x65536 full-rank OGW-4D), represented in 1.09 GB of structured geometric parameters (not arbitrary incompressible Shannon-random bytes)."
+  }
+}
