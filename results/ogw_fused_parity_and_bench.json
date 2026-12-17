@@ -1,0 +1,102 @@
+{
+  "gpu": "NVIDIA GeForce RTX 2060 SUPER",
+  "parity": {
+    "512x512_fp32": {
+      "fwd_max_err": 0.0,
+      "dx_rel_err": 0.0,
+      "dw0_rel_err": 0.0,
+      "dw1_rel_err": 0.0,
+      "db_max_err": 0.0
+    },
+    "512x512_fp16": {
+      "fwd_max_err": 0.001953,
+      "dx_rel_err": 0.000431,
+      "dw0_rel_err": 0.0007,
+      "dw1_rel_err": 0.00069,
+      "db_max_err": 0.013664
+    },
+    "512x1024_fp32": {
+      "fwd_max_err": 0.0,
+      "dx_rel_err": 0.0,
+      "dw0_rel_err": 0.0,
+      "dw1_rel_err": 0.0,
+      "db_max_err": 0.0
+    },
+    "512x1024_fp16": {
+      "fwd_max_err": 0.003906,
+      "dx_rel_err": 0.000661,
+      "dw0_rel_err": 0.000609,
+      "dw1_rel_err": 0.000587,
+      "db_max_err": 0.015335
+    },
+    "1024x512_fp32": {
+      "fwd_max_err": 0.0,
+      "dx_rel_err": 0.0,
+      "dw0_rel_err": 0.0,
+      "dw1_rel_err": 0.0,
+      "db_max_err": 0.0
+    },
+    "1024x512_fp16": {
+      "fwd_max_err": 0.001953,
+      "dx_rel_err": 0.000617,
+      "dw0_rel_err": 0.000623,
+      "dw1_rel_err": 0.000666,
+      "db_max_err": 0.007538
+    },
+    "128x512_fp32": {
+      "fwd_max_err": 0.0,
+      "dx_rel_err": 0.0,
+      "dw0_rel_err": 0.0,
+      "dw1_rel_err": 0.0,
+      "db_max_err": 0.0
+    },
+    "128x512_fp16": {
+      "fwd_max_err": 0.001953,
+      "dx_rel_err": 0.000461,
+      "dw0_rel_err": 0.000582,
+      "dw1_rel_err": 0.000625,
+      "db_max_err": 0.012417
+    },
+    "4096x4096_fp32": {
+      "fwd_max_err": 0.0,
+      "dx_rel_err": 0.0,
+      "dw0_rel_err": 0.0,
+      "dw1_rel_err": 0.0,
+      "db_max_err": 0.0
+    },
+    "4096x4096_fp16": {
+      "fwd_max_err": 0.003906,
+      "dx_rel_err": 0.000927,
+      "dw0_rel_err": 0.000513,
+      "dw1_rel_err": 0.000509,
+      "db_max_err": 0.007462
+    }
+  },
+  "benchmarks": {
+    "4096x4096_fp16": {
+      "compression_x": 32.0,
+      "b1_dense_ms": 0.0821,
+      "b1_ogw2d_fused_ms": 0.0616,
+      "b1_speedup_vs_dense": 1.33,
+      "b32_dense_ms": 0.0937,
+      "b32_ogw2d_fused_ms": 0.0606,
+      "b32_speedup_vs_dense": 1.54
+    },
+    "512x512_m4096_fwdbwd_fp16": {
+      "dense_ms": 0.257,
+      "ogw2d_unfused_ms": 1.3069,
+      "ogw2d_fused_ms": 1.059,
+      "fused_speedup_vs_unfused": 1.23,
+      "fused_speedup_vs_dense": 0.24
+    },
+    "shader_131k_pixels_512x512_fp16": {
+      "dense_ms": 2.38,
+      "ogw2d_unfused_ms": 12.851,
+      "ogw2d_fused_silu_ms": 4.057,
+      "fused_speedup_vs_unfused": 3.17,
+      "fused_speedup_vs_dense": 0.59
+    }
+  },
+  "full_rank_512": 512,
+  "fuse_silu_fp16_err": 0.001953
+}

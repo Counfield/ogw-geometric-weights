@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ogw-geometric-weights"
+version = "0.1.0"
+description = "On-the-Fly Geometric Weight Generator (OGW), SRAM-Fused Triton Kernels, and OGW-RDFL x CSQ-Q4 Distillation Engine"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+keywords = [
+    "pytorch",
+    "triton",
+    "structured-matrices",
+    "tensor-decomposition",
+    "model-compression",
+    "quantization",
+    "distillation",
+    "neural-operators",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.1.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Counfield/ogw-geometric-weights"
+Repository = "https://github.com/Counfield/ogw-geometric-weights"
+Issues = "https://github.com/Counfield/ogw-geometric-weights/issues"
+
+[project.optional-dependencies]
+triton = [
+    "triton>=2.1.0",
+]
+benchmarks = [
+    "numpy>=1.24.0",
+]
+dev = [
+    "numpy>=1.24.0",
+    "pytest>=7.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ogw*"]

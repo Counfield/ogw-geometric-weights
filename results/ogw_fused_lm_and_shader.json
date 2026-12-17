@@ -1,0 +1,73 @@
+{
+  "lm_fused": {
+    "name": "OGW_2D_Fused_Triton",
+    "total_params": 1776128,
+    "virtual_dense_params": 16130560,
+    "virtual_compression_x": 9.08,
+    "causal_err": 0.0,
+    "wall_sec": 138.02,
+    "train_tok_per_sec": 29676.5,
+    "steady_tok_per_sec": 30193.7,
+    "peak_vram_MB": 948.7,
+    "final_val": {
+      "step": 1000,
+      "val_nll": 1.7634,
+      "val_bpb": 2.54405,
+      "val_ppl": 5.8323
+    },
+    "eval_history": [
+      {
+        "step": 250,
+        "val_nll": 2.40539,
+        "val_bpb": 3.47025,
+        "val_ppl": 11.0828
+      },
+      {
+        "step": 500,
+        "val_nll": 1.98935,
+        "val_bpb": 2.87003,
+        "val_ppl": 7.3108
+      },
+      {
+        "step": 750,
+        "val_nll": 1.82645,
+        "val_bpb": 2.63501,
+        "val_ppl": 6.2118
+      },
+      {
+        "step": 1000,
+        "val_nll": 1.7634,
+        "val_bpb": 2.54405,
+        "val_ppl": 5.8323
+      }
+    ]
+  },
+  "shaders_fused": {
+    "d256": {
+      "name": "OGW_2D_Fused_D256_62KB",
+      "total_params": 32515,
+      "fp16_model_KB": 63.51,
+      "texture_compression_vs_rgb8_x": 48.37,
+      "train_sec": 12.51,
+      "heldout_test_psnr_dB": 21.201,
+      "worst_128x128_tile_psnr_dB": 20.156,
+      "render_1024x1024_ms": 55.99,
+      "render_1024x1024_fps": 17.9,
+      "render_1080p_est_fps": 9.0,
+      "peak_vram_MB": 330.0
+    },
+    "d512": {
+      "name": "OGW_2D_Fused_D512_184KB",
+      "total_params": 87555,
+      "fp16_model_KB": 171.01,
+      "texture_compression_vs_rgb8_x": 17.96,
+      "train_sec": 22.3,
+      "heldout_test_psnr_dB": 21.349,
+      "worst_128x128_tile_psnr_dB": 20.273,
+      "render_1024x1024_ms": 141.67,
+      "render_1024x1024_fps": 7.1,
+      "render_1080p_est_fps": 3.6,
+      "peak_vram_MB": 532.0
+    }
+  }
+}

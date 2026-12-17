@@ -1,0 +1,11 @@
+# Core runtime (CPU & CUDA)
+torch>=2.1.0
+
+# Benchmark & data utilities
+numpy>=1.24.0
+
+# Optional: NVIDIA CUDA SRAM-Fused Triton kernels (Linux + CUDA GPU)
+# triton>=2.1.0
+
+# Optional: testing
+pytest>=7.0.0
